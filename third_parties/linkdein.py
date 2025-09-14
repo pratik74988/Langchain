@@ -15,7 +15,7 @@ def scrape_linkdein (profile_url : str , mock = False):
         if v not in ([], "","",None)
         and k not in ["certifications"]
     }
-
+    data["Search Result"] = profile_url
     return data
 
 if __name__ == "__main__":
